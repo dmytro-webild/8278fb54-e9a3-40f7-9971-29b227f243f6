@@ -133,7 +133,7 @@ export default function LandingPage() {
               id: "authentic-experience",              title: "Authentic Craftsmanship & Innovation",              content: "Our team brings burger passion to every order. From classic perfection to creative specials, we blend tradition with fresh ideas that keep customers coming back."
             }
           ]}
-          imageSrc="http://img.b2bpic.net/free-photo/piece-steak-with-grilled-vegetables-wooden-board_114579-4274.jpg"
+          imageSrc="http://img.b2bpic.net/free-photo/piece-steak-with-grilled-vegetables-wooden-board_114579-4274.jpg?_wi=1"
           imageAlt="Premium burger ingredients showcasing Bros እርጥብ quality commitment"
           mediaAnimation="blur-reveal"
           useInvertedBackground={false}
@@ -215,7 +215,7 @@ export default function LandingPage() {
               id: "allergies",              title: "Do you accommodate allergies?",              content: "Yes, we take allergies seriously. We maintain ingredient lists and can prepare burgers with special care. Always inform our staff about any allergies so we can ensure safety and quality."
             }
           ]}
-          imageSrc="http://img.b2bpic.net/free-photo/piece-steak-with-grilled-vegetables-wooden-board_114579-4274.jpg"
+          imageSrc="http://img.b2bpic.net/free-photo/piece-steak-with-grilled-vegetables-wooden-board_114579-4274.jpg?_wi=2"
           imageAlt="Premium burger ingredients quality assurance"
           mediaAnimation="blur-reveal"
           mediaPosition="right"
